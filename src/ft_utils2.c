@@ -71,10 +71,6 @@ int	ft_find_place_b(t_stack *stack_b, int nbr_push)
 }
 
 // This function finds the correct place of the number in stack_a.
-// In other words, it check what index number nbr_push will get 
-// after it is being pushed to the stack_a.
-
-// This function finds the correct place of the number in stack_a.
 // In other words, it checks what index number nbr_push will get 
 // after it is being pushed to stack_a.
 
@@ -96,15 +92,6 @@ int	ft_find_place_b(t_stack *stack_b, int nbr_push)
 // Continui a scorrere finché non trovi: stack_a->nbr < nbr_push && tmp->nbr > nbr_push
 // Cioè: nbr_push è tra due nodi crescenti
 // Il ciclo si ferma e i ti dice quante rotazioni servono per portare nbr_push nella posizione giusta.
-int ft_find_place_a(t_stack *stack_a, int nbr_push)
-{
-    int     i;
-    t_stack *tmp;
-
-    i = 1;
-    if (nbr_push < stack_a->nbr && nbr_push > ft_stack_last(stack_a)->nbr)
-        i = 0;
-    else if (nbr_push > ft_max(stack
 int	ft_find_place_a(t_stack *stack_a, int nbr_push)
 {
 	int		i;
